@@ -8,6 +8,19 @@ Portable agent skills in the open [Agent Skills](https://agentskills.io/specific
 |---|---|
 | [`plan-audit`](skills/plan-audit/SKILL.md) | Audits an implementation plan or spec written by an AI agent. It runs in a fresh session, ideally on a different model from the one that wrote the plan. It drafts its own approach blind, verifies every claim against the repo, docs, and read-only commands, argues the case against the plan, and writes a separate audit report. The plan itself stays untouched. |
 | [`research-panel`](skills/research-panel/SKILL.md) | Checks the claims and assumptions behind an idea against the live web, so nothing rests on a model's training data. Three delegates on three model providers each take a role, search with Exa and TinyFish, and return a verdict per claim with a quote from a page fetched in that run. |
+| [`goat-vision-sprint`](skills/goat-vision-sprint/SKILL.md) | Audits an existing repo, grounds competitive/academic prior art via Exa and Firecrawl, and surfaces ranked "so obvious it feels like magic" bets across Human DX, Agent AX, and ecosystem synergies. |
+| [`brutal-project-audit`](skills/brutal-project-audit/SKILL.md) | Strictly read-only, anti-sycophancy project audit checking architecture, cuttable bloat, claim-vs-code truth, formal verification rigor, and honest 1.0/adoption readiness. |
+| [`t3-coordinator`](skills/t3-coordinator/SKILL.md) | Coordinates multi-phase engineering work from a T3 Code thread using isolated worktrees, skill propagation, small PRs, check-in schedules, and a 5-line status board. |
+| [`greenfield-discovery-to-repo`](skills/greenfield-discovery-to-repo/SKILL.md) | Incubates a greenfield idea from inspiration links through live research, a one-question-at-a-time in-chat interview, `DESIGN.md`, GitHub repo init, and T3 project registration. |
+| [`crucible-battle-test`](skills/crucible-battle-test/SKILL.md) | Stress-tests tools through isolated shadow-parity spikes, multi-repo corpus sweeps, 5-minute fuzz/bench smokes, and dedicated `exe.dev` VM endurance soaks. |
+| [`exe-dev-deploy`](skills/exe-dev-deploy/SKILL.md) | Deploys, secures, and verifies web apps or heavy soak workloads on dedicated `exe.dev` (`*.exe.xyz`) VMs with `systemd`, HTTPS proxy, `fnox` secrets, and a ready-to-use Live Access Card. |
+| [`oss-ship-and-distribute`](skills/oss-ship-and-distribute/SKILL.md) | Polishes public repos, prunes obsolete docs, publishes pre-1.0 releases to Homebrew (`aarch64-macos` + Linux), guides macOS `.dmg` notarization, and syncs profile READMEs. |
+| [`llm-wiki-repo`](skills/llm-wiki-repo/SKILL.md) | Scaffolds and maintains a Karpathy-pattern LLM Wiki GitHub repository (`raw/`, `wiki/`, `index.md`, `log.md`, `AGENTS.md`) grounded in live sources. |
+| [`install-and-verify-tool`](skills/install-and-verify-tool/SKILL.md) | Installs a CLI or converts an external guide URL into `~/.agents/skills/`, symlinks it into Antigravity and Claude Code, and runs a live smoke test. |
+| [`zoom-out`](skills/zoom-out/SKILL.md) | Pauses implementation for an ELI5 snapshot of what actually works today (+ command to try it), open PRs/threads, top rough edges, and ranked next 3 moves. |
+| [`roadmap-then-phase`](skills/roadmap-then-phase/SKILL.md) | Locks a multi-phase brainstorming or audit output into a committed macro roadmap doc first before pivoting into per-phase `/plan` deep-dives. |
+| [`goal-handoff`](skills/goal-handoff/SKILL.md) | Checks `/goal` readiness and produces a self-contained overnight `/goal` prompt with split verification gates, pre-1.0 rules, and stop criteria. |
+| [`stakeholder-report`](skills/stakeholder-report/SKILL.md) | Produces a calm, editorial self-contained HTML artifact (via `gemini-frontend-design`) plus a non-technical team summary or demo walkthrough. |
 
 ## Install
 
